@@ -33,7 +33,7 @@ Build from source: webextension_local_filesystem_links
 
 Older stuff
 -----------
-* One-time: Install [web-ext](https://developer.mozilla.org/en-US/Add-ons/WebExtensions/Getting_started_with_web-ext) with `npm install web-ext`.
+* One-time: Install [web-ext](https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions/Getting_started_with_web-ext) with `npm install web-ext`.
 * Find API key hiere: See Tools > Manage API Keys (https://addons.mozilla.org/en-US/developers/addon/api/key/)
 
     $ ./node_modules/web-ext/bin/web-ext sign --api-key=userkey --api-secret=... -s dist

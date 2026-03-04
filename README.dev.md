@@ -22,7 +22,7 @@ Run `npm run build`, open Firefox and enter about:debugging in url bar and load 
 
 ## With Web-ext CLI
 
-Install [web-ext](https://developer.mozilla.org/en-US/Add-ons/WebExtensions/Getting_started_with_web-ext) with `npm install --global web-ext`.
+Install [web-ext](https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions/Getting_started_with_web-ext) with `npm install --global web-ext`.
 
 And run `web-ext run` in `dist` folder to start FF nightly with the Extension temporarily enabled.
 
