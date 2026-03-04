@@ -1,7 +1,15 @@
 local-filesystem-links
 ======================
 
-Overview
+[![Zovo](https://img.shields.io/badge/zovo.one-Extension%20Suite-7c3aed?style=flat-square&logo=googlechrome&logoColor=white)](https://zovo.one)
+[![Chrome Web Store](https://img.shields.io/badge/Chrome-Web%20Store-4285F4?style=flat-square&logo=googlechrome&logoColor=white)](https://chrome.google.com/webstore)
+[![License: GPLv3](https://img.shields.io/badge/License-GPLv3-blue.svg)](LICENSE)
+
+> Firefox extension that adds clickable file:// links to your browser, enabling direct access to local files and directories from web pages.
+
+Part of the [Zovo](https://zovo.one) developer tools family.
+
+## Overview
 --------
 This is the alien-local-filesystem-links extension for Mozilla Firefox.
 
@@ -36,6 +44,55 @@ License
 -------
 * GPLv3 or later
 * www.mozilla.org/MPL/ v2 or later
+
+## Install
+
+### From Chrome Web Store
+Coming soon to Chrome Web Store.
+
+### From Source
+See [README.dev.md](README.dev.md) for development setup.
+
+```bash
+# Clone the repository
+git clone https://github.com/theluckystrike/webextension_local_filesystem_links.git
+cd webextension_local_filesystem_links
+
+# Install dependencies
+npm install
+
+# Build the extension
+npm run build
+```
+
+Load in Firefox: open `about:debugging`, click **This Firefox**, and select the `dist/` folder.
+
+## Usage
+
+- Click any `file://` link on a webpage to open it directly
+- Use the statusbar icon to toggle links active/inactive
+- Configure whitelist to enable local links only on specific domains
+- Right-click to reveal file in directory
+
+## Contributing
+
+Contributions are welcome! Please feel free to submit a Pull Request.
+
+1. Fork the repository
+2. Create your feature branch (`git checkout -b feature/amazing-feature`)
+3. Commit your changes (`git commit -m 'Add some amazing feature'`)
+4. Push to the branch (`git push origin feature/amazing-feature`)
+5. Open a Pull Request
+
+## See Also
+
+- [awesome-chrome-extensions-dev](https://github.com/theluckystrike/awesome-chrome-extensions-dev) - Awesome list of tools for Chrome extension development
+- [chrome-extension-starter-mv3](https://github.com/theluckystrike/chrome-extension-starter-mv3) - Production-ready Chrome Extension starter template
+- [Zovo](https://zovo.one) - Your complete extension suite
+
+---
+
+Built by [Zovo](https://zovo.one)
 
 
 Start developing
